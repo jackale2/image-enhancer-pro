@@ -165,5 +165,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <p align="center">
-  Made with ❤️ by <a href="https://github.com/YOUR_USERNAME">Your Name</a>
+  Made with ❤️ by <a href="https://github.com/jackale2
+">Jack</a>
 </p>
