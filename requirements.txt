@@ -1,0 +1,4 @@
+# Image Enhancer Pro - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+Pillow>=9.0.0
